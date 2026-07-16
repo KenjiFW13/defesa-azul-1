@@ -264,6 +264,13 @@ export async function getAlertas(): Promise<Alerta[]> {
       <a href="https://www.linkedin.com/feed/">LinkedIn</a>
     </td>
     <td align="center">
+      <b>Kenji Fernandes Wakabayashi</b><br/>
+      RM568156 · 1TDSPB<br/>
+      Back-end Developer<br/>
+      <a href="https://github.com/kenjifw13">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/kenji-fernandes-wakabayashi/">LinkedIn</a>
+    </td>
+    <td align="center">
       <b>Gabriel Rocha Souza</b><br/>
       RM567023 · 1TDSPB<br/>
       Data Engineer<br/>
